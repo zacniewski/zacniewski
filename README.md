@@ -69,20 +69,20 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 14 February 2026 - To: 02 December 2026
+From: 14 February 2026 - To: 03 December 2026
 
-Total Time: 250 hrs 29 mins
+Total Time: 250 hrs 43 mins
 
-Markdown                   109 hrs 54 mins       ███████████░░░░░░░░░░░░░░   43.86 %
-Python                     54 hrs 13 mins        █████▒░░░░░░░░░░░░░░░░░░░   21.64 %
-HTML                       22 hrs 55 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   09.15 %
+Markdown                   110 hrs 9 mins        ███████████░░░░░░░░░░░░░░   43.91 %
+Python                     54 hrs 13 mins        █████▒░░░░░░░░░░░░░░░░░░░   21.61 %
+HTML                       22 hrs 55 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   09.14 %
 YAML                       11 hrs 50 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   04.72 %
 Java                       9 hrs 23 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.75 %
 GitIgnore file             8 hrs 19 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.32 %
 Text                       6 hrs 48 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.72 %
 Bash                       4 hrs 54 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.96 %
 Docker                     4 hrs                 ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.60 %
-TOML                       3 hrs 58 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.59 %
+TOML                       3 hrs 58 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.58 %
 SQL                        3 hrs 47 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.51 %
 JSON                       3 hrs 13 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.28 %
 JavaScript                 1 hr 38 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 %
